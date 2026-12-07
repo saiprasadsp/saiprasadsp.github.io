@@ -5,3 +5,7 @@
 - title: "TryHackMe — GamingServer Walkthrough"
   url: "/gamingserver"
   description: "TryHackMe — GamingServer Walkthrough"
+- title: "TryHackMe — The Unwinnable Game"
+  url: "/aoc-sidequest-2026"
+  internal: true
+  description: "A safe summary of client-side trust and command-injection lessons from the lab"
