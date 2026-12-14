@@ -1,108 +1,29 @@
 ---
-layout: page
-title: "Blog"
-page_class: blog
+layout: default
+title: Lab Journal
 permalink: /blog
 ---
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
-  
-  .wrap{ 
-    max-width:800px; 
-    margin:60px auto; 
-    padding:0 24px;
-  }
-  
-  .wrap h1{ 
-    font-size:42px; 
-    font-weight:800; 
-    margin:0 0 8px 0;
-    color: var(--text);
-    position: relative;
-    z-index: 10;
-  }
-  
-  .lead{ 
-    color: var(--muted); 
-    margin-bottom:36px; 
-    font-size:16px;
-  }
-  
-  .entry{ 
-    padding:18px 0; 
-    border-bottom:1px solid rgba(184, 204, 194, 0.15);
-  }
-  
-  .entry:last-child{ 
-    border-bottom:none; 
-  }
-  
-  .entry a{ 
-    font-size:19px; 
-    font-weight:600; 
-    color: var(--text);
-    text-decoration:none;
-  }
-  
-  .entry a:hover{ 
-    color: var(--accent);
-  }
-  
-  .entry .desc{ 
-    color: var(--muted); 
-    font-size:14.5px; 
-    margin-top:4px;
-  }
-  
-  .entry .date{ 
-    color: var(--accent); 
-    font-size:12.5px; 
-    font-weight:600; 
-    margin-right:10px;
-  }
 
-  @media (max-width: 640px) {
-    .wrap {
-      margin: 50px auto;
-      padding: 0 16px;
-    }
-    
-    .wrap h1 {
-      font-size: 28px;
-      margin: 0 0 12px 0;
-    }
-    
-    .lead {
-      font-size: 14px;
-      margin-bottom: 24px;
-    }
-    
-    .entry {
-      padding: 14px 0;
-    }
-    
-    .entry a {
-      font-size: 16px;
-    }
-  }
-</style>
+<div class="eyebrow">FIELD NOTES / TECHNICAL JOURNAL</div>
+<h1>Lab journal</h1>
+<p class="lede">CTF writeups, security investigations, digital forensics, and engineering experiments. These notes focus on the process and evidence behind each result.</p>
 
-<div class="wrap">
-  <h1>Blog</h1>
-  <p class="lead">Writeups, notes, and links from CTFs and security practice.</p>
+<h2>Research categories</h2>
+<div class="grid">
+  <section class="card"><h3>CTF investigations</h3><p>TryHackMe and Advent of Cyber challenges.</p></section>
+  <section class="card"><h3>Digital forensics</h3><p>Windows memory analysis, process investigation, and network artefacts.</p></section>
+  <section class="card"><h3>Web security</h3><p>Application and API vulnerability testing in authorized environments.</p></section>
+  <section class="card"><h3>Engineering notes</h3><p>Development experiments, debugging, and security-focused implementation.</p></section>
+</div>
 
+<h2>Recent entries</h2>
+<div class="post-list">
   {% for post in site.posts %}
-  <div class="entry">
-    <span class="date">{{ post.date | date: "%b %-d, %Y" }}</span>
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    {% if post.excerpt %}<div class="desc">{{ post.excerpt | strip_html | truncatewords: 24 }}</div>{% endif %}
-  </div>
-  {% endfor %}
-
-  {% for item in site.data.writeups %}
-  <div class="entry">
-    <a href="{{ item.url }}" {% unless item.internal %}target="_blank" rel="noopener"{% endunless %}>{{ item.title }}</a>
-    {% if item.description %}<div class="desc">{{ item.description }}</div>{% endif %}
-  </div>
+    <article class="post-item">
+      <div><a href="{{ post.url | relative_url }}"><strong>{{ post.title }}</strong></a><div class="muted">{{ post.excerpt | strip_html | truncate: 150 }}</div></div>
+      <span class="meta">{{ post.date | date: "%d %b %Y" }}</span>
+    </article>
+  {% else %}
+    <p class="muted">No journal entries have been published yet. Add your verified writeups as Markdown files in <code>_posts/</code>.</p>
   {% endfor %}
 </div>
