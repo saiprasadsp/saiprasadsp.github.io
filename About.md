@@ -8,7 +8,7 @@ permalink: /about
 <h1>About me</h1>
 <p class="lede">Software engineering meets application security.</p>
 
-<p>I'm Shiva Sai Prasad, a full-stack developer with 3+ years of development experience and a growing focus on application security.</p>
+<p>A full-stack developer with 3+ years of development experience and a growing focus on application security.</p>
 
 <p>My professional foundation is in building software. Working with frontend interfaces, backend services, APIs, and databases has helped me understand how applications are structured and how their components interact. That understanding led me to ask a different set of questions: can users access resources they should not? Are APIs enforcing authorization correctly? Can untrusted input affect application behaviour? Is sensitive information exposed through responses or errors?</p>
 
