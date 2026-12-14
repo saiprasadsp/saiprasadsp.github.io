@@ -8,7 +8,7 @@ description: Full-stack development, application security, and hands-on technica
 <section class="hero">
   <div class="eyebrow">ENGINEERING / SECURITY / RESEARCH</div>
   <h1>Understand the build.<br>Investigate the weakness.<br><span style="color:var(--teal)">Engineer the fix.</span></h1>
-  <p class="lede">I'm Shiva Sai Prasad, a full-stack developer with 3+ years of development experience, expanding my work into application security, web/API testing, and responsible vulnerability research.</p>
+  <p class="lede">A full-stack developer with 3+ years of development experience, expanding my work into application security, web/API testing, and responsible vulnerability research.</p>
   <p class="muted">I combine software engineering experience with hands-on security labs, CTF investigations, and authorized bug bounty testing.</p>
   <div class="actions">
     <a class="button primary" href="{{ '/engineering' | relative_url }}">Explore engineering ↗</a>
