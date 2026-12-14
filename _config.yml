@@ -1,3 +1,16 @@
-theme: jekyll-theme-minimal
-title: Saiprasad | Cybersecurity & Software Engineering
-description: Cybersecurity and software engineering notes, TryHackMe lab writeups, and security projects by Shiva Sai Prasad.
+title: "DUALTRACE"
+description: "Full-stack development, application security, and hands-on technical research."
+author: "Shiva Sai Prasad"
+lang: en
+url: "https://saiprasadsp.github.io"
+baseurl: ""
+
+markdown: kramdown
+permalink: /:categories/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Copy the settings you need into your existing _config.yml.
+# Do not blindly overwrite your current configuration.
