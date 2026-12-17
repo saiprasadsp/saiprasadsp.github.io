@@ -11,7 +11,7 @@ permalink: /engineering
 <h2>Technical areas</h2>
 <div class="grid">
   <section class="card"><div class="number">01 / FRONTEND</div><h3>Interfaces & client applications</h3><p>React.js, Redux, JavaScript, HTML5, CSS3, component-based development, and API integration.</p></section>
-  <section class="card"><div class="number">02 / BACKEND</div><h3>Services & application logic</h3><p>Python, C# / ASP.NET, REST API development, backend business logic, and debugging.</p></section>
+  <section class="card"><div class="number">02 / BACKEND</div><h3>Services & application logic</h3><p>Python, Node.js, REST API development, backend business logic, and debugging.</p></section>
   <section class="card"><div class="number">03 / DATA</div><h3>Persistence & queries</h3><p>SQL and relational database fundamentals.</p></section>
   <section class="card"><div class="number">04 / DELIVERY</div><h3>Development workflow</h3><p>Git, GitHub, Docker, troubleshooting, and iterative development.</p></section>
 </div>
