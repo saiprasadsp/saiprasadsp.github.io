@@ -2,7 +2,7 @@
 layout: page
 title: "Commands"
 page_class: commands
-permalink: /cmd
+permalink: /cmd/
 ---
 
 <!DOCTYPE html>

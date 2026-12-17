@@ -1,8 +1,7 @@
-
 ---
 layout: default
 title: Lab Journal
-permalink: /blog
+permalink: /blog/
 description: CTF writeups, application security research, and engineering experiments.
 ---
 
@@ -77,11 +76,13 @@ description: CTF writeups, application security research, and engineering experi
     {% if writeups and writeups.size > 0 %}
 
       {% for writeup in writeups %}
+        {% assign writeup_url = writeup.file | default: writeup.url %}
+        {% assign writeup_category = writeup.category | default: "CTF / WRITEUP" %}
 
         <article class="ui-card">
 
           <span class="ui-label">
-            {{ writeup.category }}
+            {{ writeup_category }}
           </span>
 
           <h3>{{ writeup.title }}</h3>
@@ -89,7 +90,7 @@ description: CTF writeups, application security research, and engineering experi
           <p>{{ writeup.description }}</p>
 
           <a class="ui-link"
-             href="{{ writeup.file | relative_url }}">
+             href="{{ writeup_url | relative_url }}">
             Read Writeup →
           </a>
 

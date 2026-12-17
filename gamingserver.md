@@ -2,7 +2,7 @@
 layout: page
 title: "TryHackMe GamingServer Walkthrough"
 page_class: walkthrough
-permalink: /gamingserver
+permalink: /gamingserver/
 ---
 
 *Nov 12, 2026 · @Otter*

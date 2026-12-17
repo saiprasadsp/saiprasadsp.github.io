@@ -2,7 +2,7 @@
 layout: page
 title: "TryHackMe: The Unwinnable Game — Writeup"
 page_class: walkthrough
-permalink: /aoc-sidequest-2026
+permalink: /aoc-sidequest-2026/
 ---
 
 **Room:** [The Unwinnable Game](https://tryhackme.com/room/sq1-the-unwinnable-game-se4d)  

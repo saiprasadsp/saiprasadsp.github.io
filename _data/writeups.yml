@@ -1,11 +1,11 @@
 - title: "Pentest Command Reference"
-  url: "/cmd"
+  url: "/cmd/"
   internal: true
   description: "Categorized pentest & CTF command reference, grouped by tool"
 - title: "TryHackMe — GamingServer Walkthrough"
-  url: "/gamingserver"
+  url: "/gamingserver/"
   description: "TryHackMe — GamingServer Walkthrough"
 - title: "TryHackMe — The Unwinnable Game"
-  url: "/aoc-sidequest-2026"
+  url: "/aoc-sidequest-2026/"
   internal: true
   description: "A safe summary of client-side trust and command-injection lessons from the lab"
