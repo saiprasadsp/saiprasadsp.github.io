@@ -110,51 +110,6 @@ description: CTF writeups, application security research, and engineering experi
 
 </section>
 
-<!-- =====================================
-     RECENT JOURNAL ENTRIES
-====================================== -->
-
-<section class="section-block">
-
-  <h2 class="section-heading">Recent Entries</h2>
-
-  <div class="post-list">
-
-    {% assign journal_posts = site.posts %}
-
-    {% for post in journal_posts %}
-
-      <article class="post-item">
-
-        <div>
-          <a href="{{ post.url | relative_url }}">
-            <strong>{{ post.title }}</strong>
-          </a>
-
-          <div class="muted">
-            {{ post.excerpt | strip_html | truncate: 150 }}
-          </div>
-        </div>
-
-        <span class="meta">
-          {{ post.date | date: "%d %b %Y" }}
-        </span>
-
-      </article>
-
-    {% else %}
-
-      <p class="muted">
-        No journal entries have been published yet.
-        Add future articles as Markdown files inside
-        the <code>_posts/</code> directory.
-      </p>
-
-    {% endfor %}
-
-  </div>
-
-</section>
 
 <!-- =====================================
      RESEARCH APPROACH
