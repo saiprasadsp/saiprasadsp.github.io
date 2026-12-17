@@ -185,9 +185,3 @@ THM{REDACTED}
 - **Never trust client-side signing.** Any cryptographic secret shipped to the browser (HMAC keys, API keys) is effectively public. Signature generation and verification for anything security-relevant must happen entirely server-side, with the key never leaving the server.
 - **Never build shell commands via string concatenation with user input.** Use APIs that execute a binary with an argument array and no shell interpretation (e.g. Python's `subprocess.run([...], shell=False)`), and strictly allow-list expected input rather than blocklisting dangerous characters.
 - **Audit shell history and leftover scripts on production/lab hosts.** Sensitive operational details (paths, intended usage of maintenance scripts) leaking through `.bash_history` gave away the privilege-escalation path here.
-
-A few things to double check before you push it:
-
-Fill in the actual flag values only if TryHackMe's current writeup policy for this room allows it — otherwise keep them redacted as shown.
-The session cookie/sig values shown are already expired/room-specific, but if you want to be extra cautious, you can redact those too.
-If your GitHub Pages site needs Jekyll front matter (layout, date, categories), say so and I'll wrap this content in it — this version is plain markdown so it renders fine as a standalone file too.
