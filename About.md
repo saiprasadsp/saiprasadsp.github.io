@@ -15,7 +15,7 @@ permalink: /about
 <h2>Engineering foundation</h2>
 <div class="grid">
   <section class="card"><h3>Frontend</h3><p>React.js, Redux, JavaScript, HTML, CSS, component-based interfaces, and API integration.</p></section>
-  <section class="card"><h3>Backend</h3><p>Python, C# / ASP.NET, REST APIs, backend logic, and application debugging.</p></section>
+  <section class="card"><h3>Backend</h3><p>Python, Node.js, REST APIs, backend logic, and application debugging.</p></section>
   <section class="card"><h3>Data</h3><p>SQL and relational database fundamentals.</p></section>
   <section class="card"><h3>Workflow</h3><p>Git, GitHub, Docker, debugging, and practical problem-solving.</p></section>
 </div>
