@@ -27,3 +27,27 @@ permalink: /blog
     <p class="muted">No journal entries have been published yet. Add your verified writeups as Markdown files in <code>_posts/</code>.</p>
   {% endfor %}
 </div>
+<h2>CTF Writeups</h2>
+
+<div class="component-grid">
+
+  {% for writeup in site.data.writeups %}
+
+    <article class="ui-card">
+
+      <span class="ui-label">{{ writeup.category }}</span>
+
+      <h3>{{ writeup.title }}</h3>
+
+      <p>{{ writeup.description }}</p>
+
+      <a class="ui-link"
+         href="{{ writeup.file | relative_url }}">
+        Read Writeup →
+      </a>
+
+    </article>
+
+  {% endfor %}
+
+</div>
